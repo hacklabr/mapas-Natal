@@ -6,6 +6,7 @@ return [
         'ValuersManagement',
         'Analytics',
         'SpamDetector',
+        'ConectaEnte',
         'AdminLoginAsUser',
         'MapasBlame' => [
             'namespace' => 'MapasBlame',
